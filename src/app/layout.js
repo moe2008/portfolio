@@ -1,4 +1,4 @@
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, IBM_Plex_Mono, IBM_Plex_Sans, Orbitron } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -11,22 +11,41 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const orbitron = Orbitron({
+  variable: "--font-display",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+});
+
+const plexSans = IBM_Plex_Sans({
+  variable: "--font-plex-sans",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+});
+
+const plexMono = IBM_Plex_Mono({
+  variable: "--font-plex-mono",
+  subsets: ["latin"],
+  weight: ["400", "500"],
+});
+
 // METADATA EXPORT - Das ist der richtige Weg für App Router
 export const metadata = {
-  title: "Web Developer & Automation Expert – MERN/Next.js | modev",
+  title: "Moritz – Software Engineer | modev",
   description:
-    "SaaS-Entwicklung mit MERN/Next.js, API-Integrationen und Automationen (Zapier/n8n). Schnelle Time-to-Market, starke SEO & Performance.",
+    "Moritz, Software Engineer. Webanwendungen über den gesamten Stack – Frontend, Backend und verteilte Systeme mit TypeScript, Python, Java und C#. Teil von Agile Developer.",
 
   // Basis Meta-Tags
   keywords: [
-    "SaaS",
-    "MERN Stack",
-    "Next.js",
-    "API Integration",
-    "Automation",
-    "Zapier",
-    "n8n",
-    "Web Development",
+    "Software Engineer",
+    "Microservices",
+    "Kafka",
+    "Python",
+    "Java",
+    "C#",
+    "TypeScript",
+    "Distributed Systems",
+    "Web Applications",
   ],
   authors: [{ name: "modev" }],
   creator: "modev",
@@ -35,9 +54,9 @@ export const metadata = {
 
   // Open Graph
   openGraph: {
-    title: "Web Developer & Automation Expert – MERN/Next.js | modev",
+    title: "Moritz – Software Engineer | modev",
     description:
-      "SaaS-Entwicklung mit MERN/Next.js, API-Integrationen und Automationen (Zapier/n8n). Schnelle Time-to-Market, starke SEO & Performance.",
+      "Moritz, Software Engineer. Webanwendungen über den gesamten Stack – Frontend, Backend und verteilte Systeme mit TypeScript, Python, Java und C#. Teil von Agile Developer.",
     url: "https://example.com/de",
     siteName: "modev",
     locale: "de_DE",
@@ -47,9 +66,9 @@ export const metadata = {
   // Twitter Card
   twitter: {
     card: "summary_large_image",
-    title: "Web Developer & Automation Expert – MERN/Next.js | modev",
+    title: "Moritz – Software Engineer | modev",
     description:
-      "SaaS-Entwicklung mit MERN/Next.js, API-Integrationen und Automationen (Zapier/n8n). Schnelle Time-to-Market, starke SEO & Performance.",
+      "Moritz, Software Engineer. Webanwendungen über den gesamten Stack – Frontend, Backend und verteilte Systeme mit TypeScript, Python, Java und C#. Teil von Agile Developer.",
   },
 
   // Canonical und Alternates
@@ -98,7 +117,7 @@ export default function RootLayout({ children }) {
                 },
                 {
                   "@type": "Service",
-                  name: "SaaS Development & Automation",
+                  name: "Software Engineering",
                   provider: { "@id": "https://example.com/#organization" },
                   areaServed: ["DE", "EN"],
                   offers: { "@type": "Offer", priceRange: "€€–€€€" },
@@ -109,7 +128,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${orbitron.variable} ${plexSans.variable} ${plexMono.variable} antialiased`}
       >
         {children}
       </body>

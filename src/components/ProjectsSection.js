@@ -76,37 +76,67 @@ const ProjectsSection = ({ currentLang }) => {
       color: "border-purple-500",
     },
     {
-      name: "Proofly",
+      name: "Homelymatch",
       category:
-        currentLang === "de" ? "Social Proof Tool" : "Social Proof Tool",
+        currentLang === "de"
+          ? "Digitaler Vermietungsprozess"
+          : "Digital rental process",
       description:
         currentLang === "de"
-          ? "Live-Notification System für Websites mit Echtzeit-Analytics und einfacher Integration"
-          : "Live notification system for websites with real-time analytics and simple integration",
+          ? "Digitaler Vermietungsprozess in der Schweiz und Deutschland."
+          : "Digital rental process in Switzerland and Germany.",
       metrics: [
-        { label: "Conversion Rate", value: "+45%" },
-        {
-          label: currentLang === "de" ? "Verweildauer" : "Dwell Time",
-          value: "+120%",
-        },
+        { label: currentLang === "de" ? "Märkte" : "Markets", value: "CH · DE" },
+        { label: currentLang === "de" ? "Prozess" : "Process", value: "100%" },
       ],
-      tech: ["Next.Js", "PostgreSQL", "Supabase", "Express", "Analytics Umami"],
+      tech: ["Next.js", "Supabase", "Redis"],
       icon: (
-        <svg
-          className="w-8 h-8"
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            strokeWidth={2}
-            d="M15 17h5l-5 5v-5zM4.828 7l2.828 2.828M9 3l3 3-3 3M4 17l5-5M20 7l-5 5"
-          />
+        <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 10.5 12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z" />
         </svg>
       ),
-      color: "border-green-500",
+      color: "border-amber-500",
+    },
+    {
+      name: "Inxole",
+      category: currentLang === "de" ? "3D-Einlagen" : "3D insoles",
+      description:
+        currentLang === "de"
+          ? "3D-Einlagen erstellen und bearbeiten."
+          : "Create and edit 3D insoles.",
+      metrics: [
+        { label: "3D", value: "Edit" },
+        { label: currentLang === "de" ? "Export" : "Export", value: "STL" },
+      ],
+      tech: ["Next.js", "Three.js", "MongoDB"],
+      icon: (
+        <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16c2-6 5.5-9 8.5-9 2 0 3 .8 4.5 2.2C19 11.5 20.5 14 21 17c-2.2.6-4.5.9-7 .9-4 0-7.2-.6-10-1.9zM7.5 12.5c1.2.4 2.6.6 4 .6" />
+        </svg>
+      ),
+      color: "border-rose-500",
+    },
+    {
+      name: "Kairos",
+      category:
+        currentLang === "de"
+          ? "Zeitmanagement für Personal"
+          : "Staff time management",
+      description:
+        currentLang === "de"
+          ? "Zeitmanagementsystem für Personal."
+          : "Time management system for staff.",
+      metrics: [
+        { label: currentLang === "de" ? "Planung" : "Planning", value: "HR" },
+        { label: currentLang === "de" ? "Export" : "Export", value: "CSV" },
+      ],
+      tech: ["Next.js", "FastAPI", "PostgreSQL"],
+      icon: (
+        <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 2m6-2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      ),
+      color: "border-indigo-500",
     },
     {
       name: "Dreamfundr",

@@ -2,15 +2,15 @@ import BlogClientPage from "./BlogClientPage";
 import "../globals.css";
 
 export const metadata = {
-  title: "Blog - modev | Web Development & Automation Insights",
+  title: "Blog - modev | Software Engineering",
   description:
-    "Entdecke die neuesten Trends in Web Development, MERN Stack, Next.js, SaaS-Entwicklung und Automation. Praktische Tipps und Einblicke von einem erfahrenen Entwickler.",
+    "Notizen aus der Praxis: KI im Produkt, Architektur und Betrieb.",
   keywords:
-    "Web Development Blog, MERN Stack, Next.js, SaaS, Automation, JavaScript, TypeScript, React, Node.js",
+    "Software Engineering, KI im Produkt, EU AI Act, TypeScript, Next.js, Architektur, Webhooks",
   openGraph: {
-    title: "Blog - modev | Web Development & Automation Insights",
+    title: "Blog - modev | Software Engineering",
     description:
-      "Entdecke die neuesten Trends in Web Development, MERN Stack, Next.js, SaaS-Entwicklung und Automation.",
+      "Notizen aus der Praxis: KI im Produkt, Architektur und Betrieb.",
     type: "website",
     locale: "de_DE",
   },
